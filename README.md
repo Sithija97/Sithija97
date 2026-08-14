@@ -47,7 +47,7 @@ I’m **Sithija Shehara**, a **Senior Developer** based in **Sri Lanka** with a 
 - **LinkedIn**: [Sithija Shehara](https://www.linkedin.com/in/sithijashehara/)
 - **GitHub**: [Sithija97](https://github.com/Sithija97)
 - **Twitter**: [@Sithijashehara](https://twitter.com/Sithijashehara)
-- **Portfolio**: [sithija97.github.io](https://sithija97.github.io/)
+- **Portfolio**: [sithija-shehara-portfolio.vercel.app](https://sithija-shehara-portfolio.vercel.app/)
 
 ---
 
