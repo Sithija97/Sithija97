@@ -75,8 +75,8 @@ Currently creating **[SkillHub](https://github.com/Sithija97)**: reusable AI ski
 
 <!-- Replace the repo names below with your own. Pinned repos on your profile work too. -->
 
-[![SkillHub](https://github-readme-stats.vercel.app/api/pin/?username=Sithija97&repo=REPLACE_WITH_SKILLHUB_REPO&theme=transparent)](https://github.com/Sithija97/REPLACE_WITH_SKILLHUB_REPO)
-[![Project 2](https://github-readme-stats.vercel.app/api/pin/?username=Sithija97&repo=REPLACE_WITH_REPO_2&theme=transparent)](https://github.com/Sithija97/REPLACE_WITH_REPO_2)
+[![SkillHub](https://github-readme-stats.vercel.app/api/pin/?username=Sithija97&repo=https://github.com/Sithija97/skill-hub&theme=transparent)](https://github.com/Sithija97/skill-hub)
+
 
 ---
 
