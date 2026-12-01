@@ -71,7 +71,7 @@ Currently creating **[SkillHub](https://github.com/Sithija97)**: reusable AI ski
 
 ---
 
-## 📌 Featured projects
+<!--## 📌 Featured projects-->
 
 <!-- Replace the repo names below with your own. Pinned repos on your profile work too. -->
 
